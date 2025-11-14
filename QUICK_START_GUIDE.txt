@@ -1,0 +1,176 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║              MikroTik Hotspot Manager                                    ║
+║              Quick Start Guide for Non-Technical Users                   ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 1: INSTALLATION (One Time Only)                                    │
+└──────────────────────────────────────────────────────────────────────────┘
+
+1. Double-click: INSTALL_ONE_CLICK.bat
+
+2. Wait for installation to complete (2-5 minutes)
+
+3. Follow the setup wizard:
+   - Enter your MikroTik router IP address
+   - Enter your router username
+   - Enter your router password
+   - Press Enter to accept defaults for other options
+
+4. Done! Desktop shortcuts will be created automatically.
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ STEP 2: DAILY USE                                                        │
+└──────────────────────────────────────────────────────────────────────────┘
+
+STARTING THE APPLICATION:
+  1. Double-click "Start Hotspot Manager" on your desktop
+  2. Your browser opens automatically
+  3. Start working!
+
+STOPPING THE APPLICATION:
+  1. Double-click "Stop Hotspot Manager" on your desktop
+  2. Done!
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ WHAT YOU CAN DO                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✓ Create WiFi vouchers
+✓ Manage users
+✓ Track revenue
+✓ Print vouchers (44 per page)
+✓ View active sessions
+✓ Generate reports
+✓ Custom branding
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+PROBLEM: "Python is not installed"
+SOLUTION: 
+  1. Download Python from: https://www.python.org/downloads/
+  2. Install it (check "Add Python to PATH")
+  3. Run INSTALL_ONE_CLICK.bat again
+
+PROBLEM: "Application won't start"
+SOLUTION:
+  1. Double-click STOP_HOTSPOT_MANAGER.vbs
+  2. Wait 5 seconds
+  3. Double-click START_HOTSPOT_MANAGER.vbs again
+
+PROBLEM: "Can't connect to router"
+SOLUTION:
+  1. Check your router IP address
+  2. Make sure router is turned on
+  3. Check username and password
+  4. Run setup_secure.py to reconfigure
+
+PROBLEM: "Browser doesn't open"
+SOLUTION:
+  Open your browser manually and go to: http://localhost:5000
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ IMPORTANT FILES                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+
+DO NOT DELETE THESE:
+  ✓ .env - Your secure credentials
+  ✓ app.py - Main application
+  ✓ app/ folder - Application files
+  ✓ static/ folder - Web interface
+  ✓ templates/ folder - Web pages
+
+SAFE TO DELETE:
+  ✓ config.json.backup - Old backup file
+  ✓ *.md files - Documentation (but keep for reference)
+  ✓ test_*.py - Test files
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ SECURITY TIPS                                                            │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✓ Keep your .env file private
+✓ Don't share your password
+✓ Backup this folder regularly
+✓ Use strong passwords
+✓ Keep the application updated
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ GETTING HELP                                                             │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Email: justinkulang@gmail.com
+Phone: +211 923 616 820
+
+Documentation:
+  - README.md - Full guide
+  - SECURITY.md - Security information
+  - HOW_TO_INSTALL.txt - Installation help
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ COMMON TASKS                                                             │
+└──────────────────────────────────────────────────────────────────────────┘
+
+CREATE VOUCHERS:
+  1. Start the application
+  2. Click "Create" tab
+  3. Fill in the form
+  4. Click "Generate Vouchers"
+  5. Click "Download PDF"
+  6. Print!
+
+VIEW REVENUE:
+  1. Start the application
+  2. Click "Revenue" tab
+  3. See your earnings!
+
+MANAGE USERS:
+  1. Start the application
+  2. Click "Users" tab
+  3. View, edit, or delete users
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ TIPS FOR BEST EXPERIENCE                                                │
+└──────────────────────────────────────────────────────────────────────────┘
+
+✓ Use Google Chrome or Microsoft Edge browser
+✓ Keep the application running while working
+✓ Stop the application when done for the day
+✓ Backup your data weekly
+✓ Update your router password regularly
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│ FREQUENTLY ASKED QUESTIONS                                               │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Q: Do I need internet to use this?
+A: No, it works on your local network.
+
+Q: Can multiple people use it at once?
+A: Yes, from different computers on the same network.
+
+Q: Is my data safe?
+A: Yes, everything is stored locally and securely.
+
+Q: Can I use it on my phone?
+A: Yes, open http://YOUR-COMPUTER-IP:5000 on your phone.
+
+Q: How do I backup my data?
+A: Copy the entire application folder to a safe location.
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║                                                                          ║
+║                    YOU'RE READY TO GO!                                   ║
+║                                                                          ║
+║              Double-click "Start Hotspot Manager"                        ║
+║                    to begin using the application                        ║
+║                                                                          ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+Version: 2.0
+Date: November 13, 2024
+Made with ❤️ by The IT Dad

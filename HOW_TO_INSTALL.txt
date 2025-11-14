@@ -1,0 +1,94 @@
+========================================
+  HOTSPOT MANAGER v2.0
+  Simple Installation Guide
+========================================
+
+FOR NON-TECHNICAL USERS
+No programming knowledge needed!
+
+========================================
+STEP 1: Install Python (One-Time Setup)
+========================================
+
+1. Go to: https://www.python.org/downloads/
+2. Click the big yellow "Download Python" button
+3. Run the downloaded file
+4. IMPORTANT: Check the box "Add Python to PATH"
+5. Click "Install Now"
+6. Wait for installation to complete
+7. Click "Close"
+
+========================================
+STEP 2: Install Hotspot Manager
+========================================
+
+1. Find the file: EASY_INSTALL.bat
+2. Double-click it
+3. Follow the on-screen instructions
+4. Wait for installation (2-3 minutes)
+5. Done!
+
+========================================
+STEP 3: Start Using
+========================================
+
+After installation, you'll have 2 shortcuts on your desktop:
+
+1. "Start Hotspot Manager" - Double-click to start
+2. "Stop Hotspot Manager" - Double-click to stop
+
+That's it! No command windows, no technical stuff!
+
+========================================
+HOW TO USE
+========================================
+
+1. Double-click "Start Hotspot Manager"
+2. Your web browser opens automatically
+3. Enter your Mikrotik router details:
+   - IP Address (usually 192.168.88.1)
+   - Username (usually admin)
+   - Password (your router password)
+4. Click "Connect"
+5. Start managing your hotspot!
+
+========================================
+FEATURES
+========================================
+
+- Create WiFi users
+- Generate vouchers with QR codes
+- Monitor active sessions
+- Export to PDF/Excel
+- Custom branding for vouchers
+- Multi-language support
+
+========================================
+TROUBLESHOOTING
+========================================
+
+Problem: "Python is not installed" error
+Solution: Install Python (see Step 1 above)
+
+Problem: Application won't start
+Solution: 
+  1. Make sure Python is installed
+  2. Run EASY_INSTALL.bat again
+  3. Restart your computer
+
+Problem: Can't connect to Mikrotik
+Solution:
+  1. Check your router IP address
+  2. Make sure API is enabled on Mikrotik
+  3. Check username and password
+
+========================================
+SUPPORT
+========================================
+
+Email: justinkulang@gmail.com
+Phone: +211 923 616 820
+
+========================================
+ENJOY YOUR HOTSPOT MANAGER!
+========================================

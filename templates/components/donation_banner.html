@@ -1,0 +1,200 @@
+<!-- Donation Banner Component -->
+<div class="donation-banner" id="donationBanner" style="display: none;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h5 class="mb-1">
+                    <i class="fas fa-heart text-danger"></i>
+                    <span data-translate="donation.title">Support Open Source Development</span>
+                </h5>
+                <p class="mb-0 small">
+                    <span data-translate="donation.message">
+                        This software is free and open source. If you find it useful, please consider supporting its development.
+                    </span>
+                </p>
+            </div>
+            <div class="col-md-4 text-md-end mt-2 mt-md-0">
+                <a href="#" class="btn btn-sm btn-danger me-2" data-bs-toggle="modal" data-bs-target="#donationModal">
+                    <i class="fas fa-donate"></i>
+                    <span data-translate="donation.donate">Donate</span>
+                </a>
+                <button class="btn btn-sm btn-outline-secondary" onclick="dismissDonationBanner()">
+                    <i class="fas fa-times"></i>
+                    <span data-translate="donation.dismiss">Dismiss</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Donation Modal -->
+<div class="modal fade" id="donationModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title">
+                    <i class="fas fa-heart"></i>
+                    <span data-translate="donation.modal_title">Support This Project</span>
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <h4 data-translate="donation.thank_you">Thank you for using Mikrotik Hotspot Manager!</h4>
+                    <p class="text-muted" data-translate="donation.free_message">
+                        This software is completely free and open source. Your donations help keep it that way.
+                    </p>
+                </div>
+
+                <div class="row g-3">
+                    <!-- PayPal -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body text-center">
+                                <i class="fab fa-paypal fa-3x text-primary mb-3"></i>
+                                <h5>PayPal</h5>
+                                <p class="small text-muted">Quick and secure</p>
+                                <a href="https://paypal.me/justinkulang" target="_blank" class="btn btn-primary btn-sm">
+                                    Donate via PayPal
+                                </a>
+                                <p class="small mt-2 mb-0">justinkulang@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Money -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-mobile-alt fa-3x text-success mb-3"></i>
+                                <h5>Mobile Money</h5>
+                                <p class="small text-muted">Airtel, MTN, Orange</p>
+                                <div class="alert alert-success mb-0">
+                                    <strong>+211 923 616 820</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Buy Me a Coffee -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-coffee fa-3x text-warning mb-3"></i>
+                                <h5>Buy Me a Coffee</h5>
+                                <p class="small text-muted">$5, $10, or custom</p>
+                                <a href="https://buymeacoffee.com/justinkulang" target="_blank" class="btn btn-warning btn-sm">
+                                    Buy Me a Coffee
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GitHub Sponsors -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body text-center">
+                                <i class="fab fa-github fa-3x text-dark mb-3"></i>
+                                <h5>GitHub Sponsors</h5>
+                                <p class="small text-muted">Monthly support</p>
+                                <a href="https://github.com/sponsors/justinkulang" target="_blank" class="btn btn-dark btn-sm">
+                                    Become a Sponsor
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert alert-info mt-4">
+                    <h6><i class="fas fa-info-circle"></i> Other Ways to Help</h6>
+                    <ul class="mb-0 small">
+                        <li>⭐ Star the project on GitHub</li>
+                        <li>🐛 Report bugs and suggest features</li>
+                        <li>📝 Contribute code or documentation</li>
+                        <li>📢 Share with others who might benefit</li>
+                        <li>🌍 Help translate to other languages</li>
+                    </ul>
+                </div>
+
+                <div class="text-center mt-3">
+                    <p class="small text-muted mb-0">
+                        <i class="fas fa-envelope"></i> justinkulang@gmail.com |
+                        <i class="fas fa-phone"></i> +211 923 616 820
+                    </p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <span data-translate="donation.close">Close</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.donation-banner {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    animation: slideDown 0.5s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.donation-banner h5 {
+    color: white;
+    font-weight: 600;
+}
+
+.donation-banner p {
+    color: rgba(255,255,255,0.9);
+}
+
+.donation-banner .btn-danger {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+</style>
+
+<script>
+// Show donation banner after 30 seconds of usage
+setTimeout(function() {
+    const dismissed = localStorage.getItem('donationBannerDismissed');
+    const lastShown = localStorage.getItem('donationBannerLastShown');
+    const now = Date.now();
+    
+    // Show if never dismissed or if 7 days have passed
+    if (!dismissed || (lastShown && now - parseInt(lastShown) > 7 * 24 * 60 * 60 * 1000)) {
+        document.getElementById('donationBanner').style.display = 'block';
+        localStorage.setItem('donationBannerLastShown', now.toString());
+    }
+}, 30000); // 30 seconds
+
+function dismissDonationBanner() {
+    document.getElementById('donationBanner').style.display = 'none';
+    localStorage.setItem('donationBannerDismissed', 'true');
+    localStorage.setItem('donationBannerLastShown', Date.now().toString());
+}
+</script>

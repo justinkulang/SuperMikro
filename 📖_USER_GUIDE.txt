@@ -1,0 +1,262 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║           HOTSPOT MANAGER v2.0 - USER GUIDE                   ║
+║              For Non-Technical Users                           ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📥 INSTALLATION (First Time Only)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPTION 1: Easy Installation (Recommended)
+──────────────────────────────────────────
+1. Double-click: EASY_INSTALL.bat
+2. Follow the on-screen instructions
+3. Wait 2-3 minutes
+4. Done!
+
+OPTION 2: Graphical Installation
+──────────────────────────────────
+1. Double-click: INSTALL_GUI.bat
+2. Click "Install" button
+3. Wait for completion
+4. Done!
+
+⚠️ IMPORTANT: If you see "Python not installed" error:
+   1. Go to: https://www.python.org/downloads/
+   2. Download and install Python
+   3. CHECK the box "Add Python to PATH"
+   4. Run the installer again
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 STARTING THE APPLICATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After installation, you'll have shortcuts on your desktop:
+
+📱 "Start Hotspot Manager"
+   └─ Double-click to start the application
+   └─ Runs silently in background (no windows)
+   └─ Opens automatically in your browser
+
+🛑 "Stop Hotspot Manager"
+   └─ Double-click to stop the application
+   └─ Use when you're done
+
+✨ The application runs completely in the background!
+   No command windows, no technical stuff!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔌 CONNECTING TO YOUR ROUTER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+When you first start the application:
+
+1. Enter Router Details:
+   ┌─────────────────────────────────────┐
+   │ IP Address: 192.168.88.1            │  ← Usually this
+   │ Username:   admin                   │  ← Usually this
+   │ Password:   [your router password]  │  ← Your password
+   └─────────────────────────────────────┘
+
+2. Click "Connect"
+
+3. You're in! 🎉
+
+💡 TIP: If you don't know your router IP:
+   - It's usually: 192.168.88.1
+   - Or check your router's label
+   - Or ask your network administrator
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👥 MANAGING USERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CREATE A SINGLE USER
+────────────────────
+1. Click "Users" tab
+2. Click "Add User" button
+3. Fill in:
+   - Username (e.g., guest001)
+   - Password (e.g., wifi1234)
+   - Profile (e.g., default)
+4. Click "Create"
+
+CREATE MULTIPLE USERS (BULK)
+────────────────────────────
+1. Click "Vouchers" tab
+2. Enter number of users (e.g., 10)
+3. Choose settings:
+   - Profile
+   - Time limit (optional)
+   - Data limit (optional)
+4. Click "Generate Vouchers"
+5. Download PDF with all vouchers!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 CUSTOMIZING VOUCHERS (BRANDING)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Make vouchers look professional with your business branding!
+
+1. In the application, click "Branding" (or go to /branding)
+
+2. Toggle ON "Enable Custom Branding"
+
+3. Fill in your details:
+   ┌─────────────────────────────────────┐
+   │ Business Name: My Cafe WiFi         │
+   │ Brand Color:   [Pick your color]    │
+   │ Phone:         +1234567890           │
+   │ Email:         info@mycafe.com       │
+   │ Website:       https://mycafe.com    │
+   └─────────────────────────────────────┘
+
+4. See live preview of your voucher!
+
+5. Click "Save Settings"
+
+6. All future vouchers will use your branding! 🎨
+
+💡 TIP: Use emojis in business name for visual appeal:
+   ☕ Cafe WiFi
+   🏨 Hotel Guest Network
+   🏢 Office WiFi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📄 GENERATING VOUCHERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PRINT VOUCHERS
+──────────────
+1. Go to "Users" tab
+2. Click "Vouchers (PDF)" button
+3. PDF downloads automatically
+4. Open and print!
+
+Each voucher includes:
+✓ Username and password
+✓ QR code for easy connection
+✓ Your business branding
+✓ Contact information
+
+EXPORT TO EXCEL
+───────────────
+1. Go to "Users" tab
+2. Click "Export Excel" button
+3. Excel file downloads
+4. Open in Microsoft Excel or Google Sheets
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 MONITORING SESSIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VIEW ACTIVE USERS
+─────────────────
+1. Click "Sessions" tab
+2. See all connected users
+3. View their:
+   - Connection time
+   - Data usage
+   - IP address
+
+DISCONNECT A USER
+─────────────────
+1. Go to "Sessions" tab
+2. Find the user
+3. Click "Disconnect" button
+4. User is disconnected immediately
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌍 CHANGING LANGUAGE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The application supports multiple languages:
+
+1. Look for language selector (usually top-right)
+2. Click and choose:
+   - English
+   - العربية (Arabic)
+   - Français (French)
+3. Interface changes immediately!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM: Application won't start
+SOLUTION:
+  1. Make sure Python is installed
+  2. Run EASY_INSTALL.bat again
+  3. Restart your computer
+  4. Try again
+
+PROBLEM: Can't connect to router
+SOLUTION:
+  1. Check router IP address (usually 192.168.88.1)
+  2. Verify username (usually admin)
+  3. Check password
+  4. Make sure router API is enabled
+  5. Check network connection
+
+PROBLEM: Vouchers not generating
+SOLUTION:
+  1. Make sure you're connected to router
+  2. Check if users were created
+  3. Try exporting again
+  4. Check browser downloads folder
+
+PROBLEM: Branding not appearing
+SOLUTION:
+  1. Make sure "Enable Custom Branding" is ON
+  2. Click "Save Settings"
+  3. Generate new vouchers
+  4. Clear browser cache
+
+PROBLEM: Application running slow
+SOLUTION:
+  1. Close other programs
+  2. Restart the application
+  3. Restart your computer
+  4. Check internet connection
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 TIPS & TRICKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Use descriptive usernames (guest001, guest002, etc.)
+✓ Set time limits for temporary access
+✓ Use data limits to control usage
+✓ Print vouchers in advance for events
+✓ Customize branding for professional look
+✓ Export to Excel for record keeping
+✓ Monitor sessions regularly
+✓ Disconnect inactive users
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📞 SUPPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help? Contact us:
+
+📧 Email: justinkulang@gmail.com
+📱 Phone: +211 923 616 820
+👨‍💻 Developer: The IT Dad
+
+We're here to help! 😊
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎉 ENJOY YOUR HOTSPOT MANAGER!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Thank you for using Hotspot Manager v2.0!
+
+We hope this makes managing your WiFi hotspot easy and enjoyable.
+
+If you find it useful, please share with others! 🌟
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Version: 2.0
+Last Updated: November 9, 2024

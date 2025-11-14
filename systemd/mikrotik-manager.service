@@ -1,0 +1,28 @@
+[Unit]
+Description=Mikrotik Hotspot Manager
+After=network.target
+
+[Service]
+Type=exec
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/mikrotik-manager
+Environment=PATH=/opt/mikrotik-manager/venv/bin
+EnvironmentFile=/opt/mikrotik-manager/.env
+ExecStart=/opt/mikrotik-manager/venv/bin/gunicorn --config gunicorn.conf.py wsgi:app
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=5
+PrivateTmp=true
+Restart=on-failure
+RestartSec=10
+
+# Security settings
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/mikrotik-manager/logs
+ReadWritePaths=/opt/mikrotik-manager/config
+
+[Install]
+WantedBy=multi-user.target
